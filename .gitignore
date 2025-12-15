@@ -1,0 +1,68 @@
+# ------------------------
+# OS / Editor / System
+# ------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.npz
+*.npy
+
+# ------------------------
+# Jupyter
+# ------------------------
+.ipynb_checkpoints/
+.notebooks_cache/
+*.nbconvert.ipynb
+
+# ------------------------
+# Virtual Environments
+# ------------------------
+env/
+venv/
+.venv/
+
+# ------------------------
+# Data (DO NOT TRACK)
+# ------------------------
+data/raw/
+data/processed/
+data/*.json
+data/**/*.json
+data/**/*.csv
+
+# Allow small metadata files
+!data/README.md
+
+# ------------------------
+# Figures
+# ------------------------
+figures/*.png
+figures/*.jpg
+figures/*.jpeg
+figures/*.svg
+
+# Keep empty directories with a placeholder
+!figures/.gitkeep
+
+# ------------------------
+# Temporary / Logs
+# ------------------------
+*.log
+*.tmp
+*.bak
+
+# ------------------------
+# Project-specific
+# ------------------------
+*.model
+*.ckpt
